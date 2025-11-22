@@ -1,0 +1,1 @@
+<view class="data-v-d7f6be78"><block wx:if="{{showTip}}"><view class="uni-add-tips-box data-v-d7f6be78"><view data-event-opts="{{[['tap',[['hideTip',['$event']]]]]}}" class="uni-add-tips-content data-v-d7f6be78" bindtap="__e"><text class="data-v-d7f6be78">{{tip}}</text></view></view></block></view>

@@ -1,0 +1,1 @@
+<view class="data-v-5fabd218"><block qq:if="{{showTip}}"><view class="uni-add-tips-box data-v-5fabd218"><view data-event-opts="{{[['tap',[['hideTip',['$event']]]]]}}" class="uni-add-tips-content data-v-5fabd218" bindtap="__e"><text class="data-v-5fabd218">{{tip}}</text></view></view></block></view>

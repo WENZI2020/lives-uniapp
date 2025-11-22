@@ -1,0 +1,1 @@
+<view><block qq:if="{{webViewSrc.length}}"><web-view src="{{webViewSrc}}" data-event-opts="{{[['message',[['reciveMessage',['$event']]]]]}}" bindmessage="__e"></web-view></block></view>

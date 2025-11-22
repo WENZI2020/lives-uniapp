@@ -1,0 +1,80 @@
+@charset "UTF-8";
+/* 颜色变量 */
+/* 行为相关颜色 */
+/* 文字基本颜色 */
+/* 背景颜色 */
+/* 边框颜色 */
+/* 尺寸变量 */
+/* 文字尺寸 */
+/* 图片尺寸 */
+/* Border Radius */
+/* 水平间距 */
+/* 垂直间距 */
+/* 透明度 */
+/* 文章场景相关 */
+#search {
+  position: relative;
+}
+#search .van-search {
+  position: -webkit-sticky;
+  position: sticky;
+  top: 0;
+  left: 0;
+  z-index: 999;
+  border-bottom: 2rpx solid #efefef;
+  background: #ffffff;
+}
+#search .sug {
+  padding: 0 5px;
+}
+#search .sug view {
+  display: -webkit-box;
+  display: -webkit-flex;
+  display: flex;
+  -webkit-box-align: center;
+  -webkit-align-items: center;
+          align-items: center;
+  -webkit-box-pack: justify;
+  -webkit-justify-content: space-between;
+          justify-content: space-between;
+  padding: 26rpx 0;
+  border-bottom: 2rpx solid #efefef;
+}
+#search .sug view .text {
+  font-size: 24rpx;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  overflow: hidden;
+  margin-right: 3px;
+}
+#search .hist {
+  padding: 0 5px;
+}
+#search .hist .title {
+  display: -webkit-box;
+  display: -webkit-flex;
+  display: flex;
+  -webkit-box-align: center;
+  -webkit-align-items: center;
+          align-items: center;
+  -webkit-box-pack: justify;
+  -webkit-justify-content: space-between;
+          justify-content: space-between;
+  font-size: 26rpx;
+  height: 80rpx;
+  border-bottom: 2rpx solid #efefef;
+}
+#search .hist .title .van-icon {
+  font-size: 17px;
+}
+#search .hist .content {
+  display: -webkit-box;
+  display: -webkit-flex;
+  display: flex;
+  -webkit-flex-wrap: wrap;
+          flex-wrap: wrap;
+}
+#search .hist .content .van-tag {
+  margin: 5px 5px 0 0;
+}
+

@@ -1,0 +1,36 @@
+@charset "UTF-8";
+/* 颜色变量 */
+/* 行为相关颜色 */
+/* 文字基本颜色 */
+/* 背景颜色 */
+/* 边框颜色 */
+/* 尺寸变量 */
+/* 文字尺寸 */
+/* 图片尺寸 */
+/* Border Radius */
+/* 水平间距 */
+/* 垂直间距 */
+/* 透明度 */
+/* 文章场景相关 */
+#list {
+  position: relative;
+}
+#list .search {
+  position: -webkit-sticky;
+  position: sticky;
+  top: 0;
+  left: 0;
+  z-index: 999;
+}
+#list .van-card__tag {
+  position: absolute;
+  left: 0;
+}
+#list .van-card__img {
+  background: #ffffff;
+}
+#list .van-divider {
+  margin: 0px auto;
+  padding: 16px 0;
+}
+

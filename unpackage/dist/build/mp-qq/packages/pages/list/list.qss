@@ -1,0 +1,1 @@
+#list{position:relative}#list .search{position:-webkit-sticky;position:sticky;top:0;left:0;z-index:999}#list .van-card__tag{position:absolute;left:0}#list .van-card__img{background:#fff}#list .van-divider{margin:0 auto;padding:16px 0}

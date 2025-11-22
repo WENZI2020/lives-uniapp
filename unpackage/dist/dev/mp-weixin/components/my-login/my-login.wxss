@@ -1,0 +1,80 @@
+@charset "UTF-8";
+/* 颜色变量 */
+/* 行为相关颜色 */
+/* 文字基本颜色 */
+/* 背景颜色 */
+/* 边框颜色 */
+/* 尺寸变量 */
+/* 文字尺寸 */
+/* 图片尺寸 */
+/* Border Radius */
+/* 水平间距 */
+/* 垂直间距 */
+/* 透明度 */
+/* 文章场景相关 */
+.my-login {
+  position: relative;
+  padding-top: 30rpx;
+  padding-bottom: 50px;
+}
+.my-login .logo {
+  display: -webkit-box;
+  display: -webkit-flex;
+  display: flex;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+  -webkit-flex-direction: column;
+          flex-direction: column;
+  -webkit-box-align: center;
+  -webkit-align-items: center;
+          align-items: center;
+}
+.my-login .logo image {
+  width: 100px;
+  height: 100px;
+  margin: 4px 0;
+}
+.my-login .logo button {
+  width: 90%;
+  margin: 30rpx 0;
+  border-radius: 50px;
+}
+.my-login .logo .first {
+  margin-bottom: 0;
+}
+.my-login .logo .v5-validation-btn {
+  width: 90%;
+  margin: 30rpx 0;
+  border-radius: 50px;
+}
+.my-login .logo .text {
+  color: #afafaf;
+  font-size: 24rpx;
+}
+.my-login .visitbox {
+  position: fixed;
+  left: auto;
+  top: 0px;
+  z-index: 10;
+  width: 100%;
+  max-width: 540px;
+  background: rgba(255, 255, 255, 0.8);
+}
+.my-login .bgimg {
+  position: fixed;
+  left: auto;
+  bottom: 0px;
+  z-index: -1;
+  width: 100%;
+  max-width: 540px;
+  height: 50px;
+  overflow: hidden;
+}
+.my-login .bgimg::after {
+  content: '';
+  display: block;
+  height: 100px;
+  border-radius: 100%;
+  background: #afafaf;
+}
+

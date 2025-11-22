@@ -1,0 +1,8 @@
+{
+  "component": true,
+  "usingComponents": {
+    "my-visitbox": "/components/my-visitbox/my-visitbox",
+    "v5-dialog": "/components/verify5-ui/V5Dialog",
+    "v5-button": "/components/verify5-ui/V5Button"
+  }
+}

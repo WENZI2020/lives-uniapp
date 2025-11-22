@@ -1,0 +1,1 @@
+.my-search{position:relative;height:72rpx;padding:14rpx 10px}.my-search view{display:flex;justify-content:center;align-items:center;height:inherit;border-radius:36rpx;background:#fff}.my-search view .van-icon{font-size:17px}.my-search view text{margin-left:5px;font-size:15px}

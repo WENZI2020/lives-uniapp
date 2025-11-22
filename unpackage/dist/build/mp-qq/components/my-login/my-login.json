@@ -1,0 +1,6 @@
+{
+  "usingComponents": {
+    "my-vaptcha": "/components/my-vaptcha/my-vaptcha"
+  },
+  "component": true
+}

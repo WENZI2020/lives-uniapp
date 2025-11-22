@@ -1,0 +1,1 @@
+<view id="link"><van-notify vue-id="3765701a-1" id="van-notify" data-com-type="wx" bind:__l="__l"></van-notify><web-view class="web-view" src="{{shops_info.link||error}}"></web-view></view>

@@ -1,0 +1,121 @@
+@charset "UTF-8";
+/* 颜色变量 */
+/* 行为相关颜色 */
+/* 文字基本颜色 */
+/* 背景颜色 */
+/* 边框颜色 */
+/* 尺寸变量 */
+/* 文字尺寸 */
+/* 图片尺寸 */
+/* Border Radius */
+/* 水平间距 */
+/* 垂直间距 */
+/* 透明度 */
+/* 文章场景相关 */
+.qingchu-box.data-v-e81a9170 {
+  width: 100%;
+  height: 100%;
+  text-align: center;
+  padding-top: 20rpx;
+}
+.qingchu-box > image.data-v-e81a9170 {
+  width: 50%;
+  height: 50%;
+}
+.visit-box.data-v-e81a9170 {
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  position: relative;
+  background-position: center center;
+  background-size: cover;
+}
+.visit-box .forget-pass.data-v-e81a9170 {
+  width: 136rpx;
+  height: 56rpx;
+  border: 4rpx solid #404040;
+  border-radius: 28rpx 0rpx 0rpx 28rpx;
+  font-size: 26rpx;
+  font-family: PingFang SC;
+  font-weight: bold;
+  line-height: 56rpx;
+  color: #404040;
+  opacity: 1;
+  text-align: center;
+  position: absolute;
+  top: 19rpx;
+  right: 0rpx;
+}
+.visit-box .visit-icon.data-v-e81a9170 {
+  width: 68rpx;
+  height: 68rpx;
+  opacity: 1;
+  margin: 0 auto;
+  margin-top: 180rpx;
+}
+.visit-box .visit-icon > image.data-v-e81a9170 {
+  width: 100%;
+  height: 100%;
+}
+.visit-box .visit-text.data-v-e81a9170 {
+  width: 100%;
+  height: 42rpx;
+  font-size: 32rpx;
+  font-family: PingFang SC;
+  font-weight: bold;
+  line-height: 41rpx;
+  color: #404040;
+  opacity: 1;
+  text-align: center;
+  margin-top: 15rpx;
+}
+.visit-box .visit-list.data-v-e81a9170 {
+  width: 316rpx;
+  height: 28rpx;
+  display: -webkit-box;
+  display: -webkit-flex;
+  display: flex;
+  -webkit-flex-wrap: wrap;
+          flex-wrap: wrap;
+  margin: 0 auto;
+  margin-top: 35rpx;
+  margin-bottom: 50rpx;
+}
+.visit-box .visit-list .visit-list-box.data-v-e81a9170 {
+  width: 28rpx;
+  height: 28rpx;
+  border: 4rpx solid #404040;
+  border-radius: 50%;
+  margin-right: 20rpx;
+}
+.visit-box .visit-list .visit-list-box.data-v-e81a9170:nth-last-child(1) {
+  margin-right: 0rpx;
+}
+.visit-box .visit-Nine-palaces.data-v-e81a9170 {
+  width: 508rpx;
+  height: 579rpx;
+  margin: 0 auto;
+  display: -webkit-box;
+  display: -webkit-flex;
+  display: flex;
+  -webkit-flex-wrap: wrap;
+          flex-wrap: wrap;
+}
+.visit-box .visit-Nine-palaces .visit-Nine-palaces-list.data-v-e81a9170 {
+  width: 128rpx;
+  height: 128rpx;
+  border: 4rpx solid #404040;
+  border-radius: 50%;
+  opacity: 1;
+  text-align: center;
+  font-size: 50rpx;
+  font-family: Roboto;
+  font-weight: bold;
+  line-height: 120rpx;
+  color: #404040;
+  margin-right: 50rpx;
+}
+.visit-box .visit-Nine-palaces .visit-Nine-palaces-list.data-v-e81a9170:nth-child(3n) {
+  margin-right: 0rpx;
+}
+

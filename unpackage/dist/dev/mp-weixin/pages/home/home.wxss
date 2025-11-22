@@ -1,0 +1,65 @@
+@charset "UTF-8";
+/* 颜色变量 */
+/* 行为相关颜色 */
+/* 文字基本颜色 */
+/* 背景颜色 */
+/* 边框颜色 */
+/* 尺寸变量 */
+/* 文字尺寸 */
+/* 图片尺寸 */
+/* Border Radius */
+/* 水平间距 */
+/* 垂直间距 */
+/* 透明度 */
+/* 文章场景相关 */
+#home {
+  position: relative;
+}
+#home image {
+  width: 100%;
+}
+#home .search {
+  position: -webkit-sticky;
+  position: sticky;
+  top: 0;
+  left: 0;
+  z-index: 999;
+}
+#home .swiper {
+  background: #f7f7f7;
+}
+#home .mid-button {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: calc(0px - 45px);
+  z-index: 999;
+  width: 80px;
+  height: 60px;
+  max-width: 540px;
+  margin: 0 auto;
+  text-align: center;
+}
+#home .mid-button image {
+  width: 41px;
+  height: 41px;
+}
+#home .van-col {
+  margin: 26rpx 16rpx;
+}
+#home .van-col-2 {
+  float: right;
+}
+#home .van-popup {
+  position: fixed;
+  left: auto;
+  right: auto;
+  bottom: 0px;
+  z-index: 996;
+  width: 100%;
+  max-width: 540px;
+}
+#home .van-popup image {
+  width: 48px;
+}
+
